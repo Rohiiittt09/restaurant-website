@@ -1,0 +1,4 @@
+@import "tailwindcss";
+.navh{font-family:cursive;color: rgb(67,35,11);font-weight: 100;}
+.act{border-bottom: 5px solid rgb(46, 23, 7);}
+.scro{scrollbar-width: none;}

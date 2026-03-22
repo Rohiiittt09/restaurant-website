@@ -1,0 +1,52 @@
+import React from "react";
+import { Link } from "react-router-dom";
+
+const Footer = () => {
+  return (
+    <div className=" mt-5 w-screen h-80  border-black bg-[rgb(67,35,11)] text-white flex flex-col sm:flex-row justify-center items-center">
+      <div className="   w-2/5 flex justify-center items-center">
+        <img className="invert-100" src="/img/delhicafe11.png" alt="" />
+      </div>
+      <div className="  w-3/5 flex justify-center items-center ">
+        <div className=" flex-col justify-center items-center gap-10  ">
+          <h2 className="text-[14px]">+91 9888188191</h2>
+          <h2 className="text-[14px]">delhicafe819@gmail.com</h2>
+          <Link to="" className="flex">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="white"
+              stroke-width="1.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"></path>
+              <circle cx="12" cy="11" r="2.5"></circle>
+            </svg>
+            <h2 className="underline text-[14px]">location</h2>
+          </Link>
+          <div className="  flex gap-5 sm:gap-0 sm:justify-between items-center ">
+            <Link to="#">
+              <img className=" sm:w-8 w-4" src="src/img/fblogo.png" alt="" />
+            </Link>
+            <Link to="#">
+              <img className=" sm:w-12 w-8" src="src/img/iglogo1.png" alt="" />
+            </Link>
+            <Link to="#">
+              <img className="sm:w-8 w-4" src="src/img/tlogo1.png" alt="" />
+            </Link>
+          </div>
+
+          <h1 className=" mt-10 text-[8px] sm:text-[14px]">
+            © 2026 Delhi Cafe | All Rights Reserved
+          </h1>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Footer;
