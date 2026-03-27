@@ -45,6 +45,8 @@ const Footer = () => {
           </h1>
         </div>
       </div>
+      <div className='pt-10 sm:pt-5 bg-[rgb(67,35,11)]   flex flex-col justify-center items-center text-[8px] sm:text-[12px] fo text-white'><h1>Developed by Rohit</h1><div><a href="https://linkedin.com/in/rohit-singh-9a994a317" target="_blank" 
+   rel="noopener noreferrer">LinkedIn</a></div></div>
     </div>
   );
 };
